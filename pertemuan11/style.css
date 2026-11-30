@@ -22,6 +22,10 @@ Body {
     z-index: 1050;
 }
 
+#sidebar .collapse {
+    margin-left: calc(-1 * var(--sidebar-width))
+}
+
 .sidebar-nav .nav-link{
     display: flex;
     align-items: center;
@@ -60,7 +64,7 @@ Body {
     transform: rotateY(180deg);
 }
 
-/* topbar */
+
 #topbar {
     height: var(--topbar-height);
     padding: 0 1.Srem;
@@ -113,4 +117,8 @@ Body {
 #topbar .dropdown-menu {
     z-index: 1050;
 
+}
+
+#sidebar.d-none {
+  display: none !important;
 }
